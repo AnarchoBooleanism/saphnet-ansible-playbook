@@ -7,7 +7,7 @@
 
 services:
   periphery:
-    image: ghcr.io/nikhil-gohil/komodo-periphery-sops:v2.3.4@sha256:0514b7c0bb384fd5090f2b7e22caa45c2ab8947993db315494c910586f9ca8bc # Temporary for now until Komodo adds SOPS or we build in-house solution
+    image: ghcr.io/nikhil-gohil/komodo-periphery-sops:v2.4.0@sha256:e3dbf38801deb002d8b6a5a5710a0fe8cc7da75c7024211e328ca9f70e4d742d # Temporary for now until Komodo adds SOPS or we build in-house solution
     labels:
       komodo.skip: # Prevent Komodo from stopping with StopAllContainers
     ## https://komo.do/docs/connect-servers#configuration
